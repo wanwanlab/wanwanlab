@@ -1,16 +1,18 @@
-## Hi there 👋
+# WanwanLab
 
-<!--
-**wanwanlab/wanwanlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+你好，我是 Zhao，正在探索 AI Agent、自动化工具与个人效率系统。
 
-Here are some ideas to get you started:
+## 关注方向
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI Agent 与多智能体协作
+- 自动化工作流与开发者工具
+- 投资研究：BTC、黄金与美股资产配置
+
+## 正在做的事
+
+- 搭建个人 AI 助手与消息网关
+- 记录工具实验与研究笔记
+
+---
+
+Exploring AI agents, automation, and research workflows.
